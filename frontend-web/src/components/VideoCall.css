@@ -1,0 +1,193 @@
+.video-call-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.video-call-container {
+  background: #1a1a1a;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 800px;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.video-call-header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.video-call-header h3 {
+  color: white;
+  margin: 0;
+  font-size: 18px;
+}
+
+.close-call-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.close-call-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.error-message {
+  background: #dc3545;
+  color: white;
+  padding: 12px 20px;
+  margin: 0 20px 20px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.video-container {
+  flex: 1;
+  display: flex;
+  position: relative;
+  padding: 20px;
+  gap: 20px;
+}
+
+.remote-video-container,
+.local-video-container {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+  position: relative;
+}
+
+.remote-video-container {
+  flex: 2;
+}
+
+.local-video-container {
+  flex: 1;
+  max-width: 200px;
+}
+
+.remote-video,
+.local-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.waiting-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 18px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.call-controls {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  border-top: 1px solid #333;
+}
+
+.control-btn {
+  background: #333;
+  border: 2px solid #555;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.control-btn:hover {
+  background: #555;
+  border-color: #777;
+}
+
+.end-call-btn {
+  background: #dc3545;
+  border-color: #dc3545;
+  border-radius: 8px;
+  width: auto;
+  padding: 15px 30px;
+}
+
+.end-call-btn:hover {
+  background: #c82333;
+  border-color: #c82333;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .video-call-container {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+  }
+
+  .video-container {
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .remote-video-container {
+    flex: 1;
+  }
+
+  .local-video-container {
+    max-width: none;
+    height: 120px;
+  }
+
+  .call-controls {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .control-btn {
+    width: 50px;
+    height: 50px;
+    padding: 12px 16px;
+  }
+
+  .end-call-btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,10 @@
+node_modules*
+.env*
+dist
+./frontend-web/.env
+./frontend-web/node_modules
+./backend-api/.env
+./backend-api/node_modules
+./mobile/node_modules
+./mobile/.env
+medtrack-bestricky-firebase-adminsdk-fbsvc-18bcaa1566.json
